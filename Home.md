@@ -1,1 +1,1 @@
-bienvenu sur le mod élémentaire magique et guerrier  
+bienvenue sur le mod élémentaire magique et guerrier  
