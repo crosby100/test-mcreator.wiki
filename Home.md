@@ -1,1 +1,1 @@
-bienvenu sur la page fucke
+bienvenu sur le mod élémentaire magique et guerrier  
